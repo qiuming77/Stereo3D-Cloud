@@ -1,3 +1,4 @@
+The following instructions are from [jamohile/stereoscopic-point-clouds](https://github.com/jamohile/stereoscopic-point-clouds)
 # Stereoscopic Point Cloud Generation
 
 This program uses two 2D images as captured by a left and right camera to generate a 3D model of a scene. This allows depth awareness in software.
